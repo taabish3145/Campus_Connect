@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CampusConnect - Login</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700" rel="stylesheet">
+    <style>
+        body {
+            background: #fff;
+            font-family: 'Roboto', sans-serif;
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            justify-content: center;
+        }
+        .login-container {
+            width: 350px;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 6px 30px rgba(44,62,80,.12);
+            background: #fff;
+            text-align: center;
+        }
+        .logo {
+            width: 96px;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #4327b2;
+        }
+        .login-fields {
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+        label {
+            display: block;
+            margin-bottom: 0.2rem;
+            font-size: 1rem;
+        }
+        input[type="email"], input[type="password"] {
+            width: 100%;
+            padding: 0.7rem;
+            margin-bottom: 0.7rem;
+            border: 1px solid #b7b7b7;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+        .login-btn {
+            width: 100%;
+            padding: 0.7rem;
+            background-color: #6c3cca;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-bottom: 1rem;
+        }
+        .social-login {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .social-login img {
+            width: 36px;
+            height: 36px;
+            cursor: pointer;
+        }
+        .switch-auth {
+            font-size: 0.95rem;
+            color: #555;
+        }
+        .switch-auth a {
+            color: #ff9900;
+            font-weight: bold;
+            text-decoration: none;
+            margin-left: 5px;
+        }
+        .forgot {
+            display: block;
+            margin-bottom: .7rem;
+            color: #888;
+            font-size: 0.9rem;
+            text-align: right;
+            text-decoration: none;
+        }
+        @media (max-width: 500px) {
+            .login-container {
+                width: 95vw;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <img src="generated-image.png" alt="CampusConnect Logo" class="logo">
+        <h1>Welcome to CAMPUSCONNECT!</h1>
+        <form>
+            <div class="login-fields">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+                <a href="#" class="forgot">Forgot Password?</a>
+            </div>
+            
+            <a href="homepage.html" class="login-btn">Login</a>
+
+        </form>
+        <div class="social-login">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Logo_2013_Google.png" alt="Google">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook">
+        </div>
+        <div class="switch-auth">
+            Don't have an account? <a href="#">Create Account</a>
+        </div>
+    </div>
+</body>
+</html>

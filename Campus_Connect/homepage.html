@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CampusConnect Home</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,700" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #faf9fd;
+      font-family: 'Roboto', sans-serif;
+    }
+    .header {
+      background: #5b2dd6;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      padding: 1rem 1.5rem 1rem 0.5rem;
+      justify-content: space-between;
+      border-radius: 0 0 16px 16px;
+    }
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .menu-icon {
+      font-size: 2rem;
+      margin-right: 1rem;
+      cursor: pointer;
+    }
+    .logo {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+    .brand {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+    .profile-pic {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #fff;
+    }
+    .search-section {
+      display: flex;
+      justify-content: center;
+      margin-top: -23px;
+      margin-bottom: 1.2rem;
+    }
+    .search-bar {
+      width: 88vw;
+      max-width: 550px;
+      border-radius: 16px;
+      border: none;
+      box-shadow: 0 4px 16px rgba(44,62,80,.06);
+      padding: 1rem 1.1rem 1rem 2.6rem;
+      font-size: 1.1rem;
+      outline: none;
+      margin: 0.6rem 0;
+      background: #fff url("https://img.icons8.com/ios-filled/50/808080/search--v1.png") 0.8rem 1.1rem no-repeat;
+      background-size: 24px 24px;
+    }
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-left: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: #222;
+    }
+    .events-row {
+      display: flex;
+      gap: 1rem;
+      margin-left: 1.5rem;
+      overflow-x: auto;
+      margin-bottom: 2.5rem;
+    }
+    .event-card {
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 2px 12px rgba(44,62,80,.08);
+      min-width: 270px;
+      max-width: 290px;
+      flex: none;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .event-image {
+      width: 100%;
+      height: 95px;
+      object-fit: cover;
+    }
+    .event-content {
+      padding: 1rem;
+      position: relative;
+    }
+    .event-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 3px;
+      color: #252525;
+    }
+    .event-badge, .event-trending {
+      background: #ff9900;
+      color: #fff;
+      padding: 3px 12px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+    }
+    .event-trending {
+      right: unset;
+      left: 1rem;
+      top: 1rem;
+    }
+    .event-date-loc {
+      color: #444;
+      font-size: 0.9rem;
+      margin-bottom: 0.45rem;
+    }
+    .stats-row {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      color: #888;
+      font-size: 0.89rem;
+      margin-top: 0.1rem;
+    }
+    .book-btn {
+      background: #6c3cca;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 0.55rem 1.25rem;
+      font-size: 0.98rem;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 0.8rem;
+    }
+    .bottom-nav {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      height: 60px;
+      background: #6c3cca;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      z-index: 22;
+      border-radius: 18px 18px 0 0;
+    }
+    .bottom-nav a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.11rem;
+      font-weight: 700;
+    }
+    .bottom-nav img {
+      width: 26px; height: 26px;
+      margin-bottom: 1.5px;
+    }
+    @media (max-width: 700px) {
+      .events-row {margin-left: 5px;}
+      .section-title {margin-left: 12px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo-area">
+      <span class="menu-icon">&#9776;</span>
+      <img src="generated-image.png" class="logo" alt="CampusConnect Logo">
+      <span class="brand">CAMPUS CONNECT</span>
+    </div>
+    <img src="profile.png" class="profile-pic" alt="Profile">
+  </div>
+  <div class="search-section">
+    <input class="search-bar" type="text" placeholder="Search for events, clubs, workshops...">
+  </div>
+  <div class="section-title">Trending Events</div>
+  <div class="events-row">
+    <div class="event-card">
+      <img src="event-music.jpg" class="event-image" alt="Music Fest">
+      <div class="event-content">
+        <div class="event-title">COSMIC SOUNDS: B-Tech<br>B-Tech Music Fest</div>
+        <span class="event-badge">HURRY UP!</span>
+        <div class="event-date-loc">Oct 26, 7 PM<br>College Grounds</div>
+        <div class="stats-row">
+          <span>👁 1.2K Views</span>
+          <span>💜 250 Likes</span>
+        </div>
+        <button class="book-btn">Book Now</button>
+      </div>
+    </div>
+    <div class="event-card">
+      <img src="event-culture.jpg" class="event-image" alt="Cultural Daze">
+      <div class="event-content">
+        <div class="event-title">CULTURAL DAZE: Annual Fest</div>
+        <span class="event-badge event-trending">Trending</span>
+        <div class="event-date-loc">Dec 5-8<br>Main Amphitheater</div>
+      </div>
+    </div>
+  </div>
+  <div class="bottom-nav">
+    <a href="#"><img src="https://img.icons8.com/ios-filled/50/ffffff/home.png">Home</a>
+    <a href="#"><img src="https://img.icons8.com/ios-filled/50/ffffff/planner.png">Bookings</a>
+    <a href="#"><img src="https://img.icons8.com/ios-filled/50/ffffff/ticket.png">Tickets</a>
+    <a href="#"><img src="https://img.icons8.com/ios-filled/50/ffffff/user-male-circle.png">Profile</a>
+  </div>
+</body>
+</html>
